@@ -42,6 +42,6 @@
     "tsdown": "^0.22.14",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "vitest": "5.0.5",
-    "ws": "^8.18.3"
+    "ws": "^8.23.0"
   }
 }
